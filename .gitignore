@@ -1,0 +1,137 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyTorch / ML Models
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+models/*/
+!models/.gitkeep
+*.bin
+*.onnx
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Data files (large datasets)
+*.csv
+*.json
+!requirements.txt
+!package.json
+!tsconfig.json
+!*.config.json
+processed_data/*.json
+processed_data/*.csv
+dataset_sample.json
+evaluation_results.json
+sample_predictions.json
+
+# Logs
+*.log
+logs/
+wandb/
+tensorboard/
+runs/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# NLTK data (user-specific)
+nltk_data/
+
+# Hugging Face cache
+.cache/
+huggingface/
+transformers_cache/
+
+# Checkpoints and training artifacts
+checkpoint-*/
+*.checkpoint
+training_args.bin
+trainer_state.json
+optimizer.pt
+scheduler.pt
+scaler.pt
+rng_state.pth
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Profiling
+*.prof
+
+# Large files that shouldn't be in git
+*.zip
+*.tar.gz
+*.rar
+
